@@ -23,6 +23,8 @@ Human → AI → Human approval → Payment
 
 ---
 
+[Explore my other projects in applied AI and public works monitoring →](https://github.com/Vinay-711)
+
 ## Why
 
 AI agents can reason and plan, but every economic action still needs a human
